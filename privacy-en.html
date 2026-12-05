@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · Chess Treasure</title>
+<style>
+  :root { --bg: #1a0f2e; --card: #26173f; --text: #efe6ff; --muted: #b9a8d6; --gold: #ffd36b; --line: #3d2a5e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 20px 16px 40px; }
+  h1 { font-size: 22px; color: var(--gold); margin: 0 0 4px; }
+  h2 { font-size: 16px; color: var(--gold); margin: 22px 0 6px; }
+  p, li { color: var(--text); }
+  ul { padding-left: 20px; margin: 6px 0; }
+  li { margin: 3px 0; }
+  .meta { color: var(--muted); font-size: 13px; margin: 0 0 14px; }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  b { color: #fff; }
+  a { color: var(--gold); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="meta">Chess Treasure · last updated: 5 December 2026 · <a href="privacy.html">Versione italiana</a></p>
+
+  <div class="box">
+    <p><b>In short:</b> you can play without an account. If you sign in with Google or Apple, we save your progress in
+    the cloud and your records on the leaderboards. If the app crashes, we receive a technical report to fix the bug.
+    No ads, no tracking, no selling of data. You can delete everything at any time from inside the app.</p>
+  </div>
+
+  <h2>Who handles the data</h2>
+  <p>Data controller: <b>Giulio Pennisi</b> (known as "ezzzlyfe"), the developer of the game. For questions or privacy requests, write to:
+    <a href="mailto:honcraft@proton.me"><b>honcraft@proton.me</b></a>.</p>
+
+  <h2>Without an account</h2>
+  <p>Your progress (level, gold, items, captains defeated, settings) stays on your device. The only thing that can
+    leave your phone is the technical crash report described below.</p>
+
+  <h2>With an account (Google or Apple)</h2>
+  <p>Signing in is optional. If you use it, we process:</p>
+  <ul>
+    <li><b>Account data:</b> a user identifier, the <b>email address</b> and the name that Google or Apple share with us.
+      The email is used only by the sign-in service (Firebase Authentication): the game doesn't show it and doesn't use
+      it to contact you. With Apple you can hide your real email.</li>
+    <li><b>Cloud save:</b> your game progress, so you can pick it up on another phone.</li>
+    <li><b>Leaderboards:</b> your pirate's name, your character's look and your score. These entries are
+      <b>visible to other players</b>.</li>
+    <li><b>Reports:</b> if you report an offensive name on a leaderboard, we record your identifier, the reported
+      player's identifier and the name, so we can review it.</li>
+  </ul>
+  <p>For sign-in security, Firebase also records your device's IP address. After you sign in, the phone remembers your
+    account's name and photo (on the device only) so you are signed back in automatically at launch; they are deleted
+    when you sign out.</p>
+  <h2>Protection against abuse</h2>
+  <p>To stop anyone from faking the leaderboards with programs other than the game, the app uses Firebase App Check:
+    Google verifies that requests come from the original app (Play Integrity on Android, DeviceCheck on iPhone). The
+    check uses a technical code of the device and app, does not contain your name or email and is not used to identify
+    you.</p>
+
+  <h2>Crash reports</h2>
+  <p>If the app crashes or hits an error, a technical report is sent through Firebase Crashlytics: device model, system
+    and app version, the point in the code where the error happened and a <b>random installation identifier</b>. The
+    report contains neither your name nor your email, is not linked to your account and is used only to fix problems.
+    This also happens without an account.</p>
+
+  <h2>Why we process it (legal basis)</h2>
+  <ul>
+    <li><b>Account, cloud save, leaderboards and reports:</b> to provide the service you chose to use by signing in
+      (performance of the service, Art. 6(1)(b) GDPR).</li>
+    <li><b>Crash reports and sign-in security:</b> our legitimate interest in keeping the game working and protecting it
+      from abuse (Art. 6(1)(f) GDPR).</li>
+  </ul>
+
+  <h2>Notifications</h2>
+  <p>The evening Kraken alert is a local notification scheduled on your phone: it doesn't go through any server. You
+    can turn it off in the game settings or in your phone settings.</p>
+
+  <h2>Where the data is stored</h2>
+  <p>The data is stored on Google Firebase (Firebase Authentication, Cloud Firestore, Crashlytics), which processes it
+    on our behalf as a data processor. Google may also process it outside the European Union, in particular in the
+    United States: the transfer is covered by the EU-U.S. Data Privacy Framework and the European Commission's standard
+    contractual clauses. The data is not shared with anyone else, sold, or used for advertising.</p>
+
+  <h2>How long</h2>
+  <ul>
+    <li>Account, cloud save and leaderboards: until you delete your account. Weekly leaderboards reset every Monday,
+      but old entries stay stored until the account is deleted.</li>
+    <li>Crash reports: 90 days, then Crashlytics deletes them automatically.</li>
+    <li>Reports: as long as needed to review them.</li>
+  </ul>
+
+  <h2>Deleting your data</h2>
+  <p>In the game: <b>Options → Account → Delete account and cloud data</b>. Your cloud save, your leaderboard entries and your account
+    are deleted immediately. To reset the progress on your phone, use <b>Reset progress</b>. You can also ask for
+    deletion by writing to <a href="mailto:honcraft@proton.me">honcraft@proton.me</a>, even if you no longer have the app.</p>
+
+  <h2>Your rights</h2>
+  <p>You can ask at any time to access, correct or delete your data, restrict its processing, receive it in a readable
+    format (portability) and object to processing based on legitimate interest, by writing to the contact above. We
+    reply within one month. If you believe your data is being handled improperly, you can contact your data protection
+    authority (in Italy, the Garante per la protezione dei dati personali).</p>
+
+  <h2>Children</h2>
+  <p>Anyone can play without an account. The account is meant for players aged 14 or older: under 14, a parent's
+    permission is required. If you think a child under 14 created an account without permission, write to us and we'll
+    delete it.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, we update the date at the top; for important changes we also tell you in the game.</p>
+</main>
+</body>
+</html>

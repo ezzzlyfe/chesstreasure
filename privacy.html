@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · Chess Treasure</title>
+<style>
+  :root { --bg: #1a0f2e; --card: #26173f; --text: #efe6ff; --muted: #b9a8d6; --gold: #ffd36b; --line: #3d2a5e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 20px 16px 40px; }
+  h1 { font-size: 22px; color: var(--gold); margin: 0 0 4px; }
+  h2 { font-size: 16px; color: var(--gold); margin: 22px 0 6px; }
+  p, li { color: var(--text); }
+  ul { padding-left: 20px; margin: 6px 0; }
+  li { margin: 3px 0; }
+  .meta { color: var(--muted); font-size: 13px; margin: 0 0 14px; }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  b { color: #fff; }
+  a { color: var(--gold); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Informativa sulla privacy</h1>
+  <p class="meta">Chess Treasure · ultimo aggiornamento: 5 dicembre 2026 · <a href="privacy-en.html">English version</a></p>
+
+  <div class="box">
+    <p><b>In breve:</b> puoi giocare senza account. Se accedi con Google o Apple, salviamo i tuoi progressi nel cloud
+    e i tuoi record nelle classifiche. Se l'app si blocca, riceviamo un rapporto tecnico per correggere l'errore.
+    Niente pubblicità, niente tracciamento, nessuna vendita di dati. Puoi eliminare tutto in qualsiasi momento dall'app.</p>
+  </div>
+
+  <h2>Chi gestisce i dati</h2>
+  <p>Titolare del trattamento: <b>Giulio Pennisi</b> (in arte "ezzzlyfe"), sviluppatore del gioco. Per domande o richieste sulla privacy scrivi a:
+    <a id="contatto" href="mailto:honcraft@proton.me"><b>honcraft@proton.me</b></a>.</p>
+
+  <h2>Senza account</h2>
+  <p>I progressi (livello, oro, oggetti, capitani battuti, impostazioni) restano sul tuo dispositivo. L'unica cosa che
+    può partire dal telefono è il rapporto tecnico sui crash descritto più sotto.</p>
+
+  <h2>Con l'account (Google o Apple)</h2>
+  <p>L'accesso è facoltativo. Se lo usi, trattiamo:</p>
+  <ul>
+    <li><b>Dati dell'account:</b> un identificativo utente, l'<b>indirizzo email</b> e il nome che Google o Apple ci
+      passano. L'email serve solo al servizio di accesso (Firebase Authentication): il gioco non la mostra e non la usa
+      per scriverti. Con Apple puoi nascondere la tua email vera.</li>
+    <li><b>Salvataggio nel cloud:</b> i progressi di gioco, per ritrovarli su un altro telefono.</li>
+    <li><b>Classifiche:</b> il nome del tuo pirata, l'aspetto del personaggio e il punteggio. Queste righe sono
+      <b>visibili agli altri giocatori</b>.</li>
+    <li><b>Segnalazioni:</b> se segnali un nome offensivo in classifica, registriamo il tuo identificativo, quello del
+      giocatore segnalato e il nome, per controllarlo.</li>
+  </ul>
+  <p>Per la sicurezza dell'accesso, Firebase registra anche l'indirizzo IP del dispositivo. Dopo l'accesso, il telefono
+    ricorda il nome e la foto del tuo account (solo sul dispositivo) per farti rientrare da solo all'avvio; se esci
+    dall'account vengono cancellati.</p>
+  <h2>Protezione dagli abusi</h2>
+  <p>Per evitare che qualcuno falsifichi le classifiche con programmi diversi dal gioco, l'app usa Firebase App Check:
+    Google verifica che le richieste arrivino dall'app originale (Play Integrity su Android, DeviceCheck su iPhone).
+    Il controllo usa un codice tecnico del dispositivo e dell'app, non contiene il tuo nome né la tua email e non serve
+    a identificarti.</p>
+
+  <h2>Rapporti sui crash</h2>
+  <p>Se l'app si blocca o incontra un errore, viene inviato un rapporto tecnico tramite Firebase Crashlytics: modello
+    del dispositivo, versione del sistema e dell'app, punto del codice in cui è avvenuto l'errore e un
+    <b>identificativo casuale dell'installazione</b>. Il rapporto non contiene il tuo nome né la tua email, non è
+    collegato al tuo account e serve solo a correggere i problemi. Avviene anche senza account.</p>
+
+  <h2>Perché li trattiamo (base giuridica)</h2>
+  <ul>
+    <li><b>Account, salvataggio nel cloud, classifiche e segnalazioni:</b> per fornirti il servizio che hai scelto di
+      usare accedendo (esecuzione del servizio, art. 6.1.b GDPR).</li>
+    <li><b>Rapporti sui crash e sicurezza dell'accesso:</b> nostro legittimo interesse a far funzionare il gioco e a
+      proteggerlo da abusi (art. 6.1.f GDPR).</li>
+  </ul>
+
+  <h2>Notifiche</h2>
+  <p>L'avviso serale del Kraken è una notifica locale programmata sul telefono: non passa da nessun server. Puoi
+    spegnerla dalle impostazioni del gioco o del telefono.</p>
+
+  <h2>Dove sono conservati</h2>
+  <p>I dati sono conservati su Google Firebase (Firebase Authentication, Cloud Firestore, Crashlytics) di Google, che li
+    tratta per nostro conto come responsabile del trattamento. Google può trattarli anche fuori dall'Unione europea,
+    in particolare negli Stati Uniti: il trasferimento è coperto dal EU-U.S. Data Privacy Framework e dalle clausole
+    contrattuali standard della Commissione europea. I dati non vengono condivisi con altri, né venduti, né usati per
+    pubblicità.</p>
+
+  <h2>Per quanto tempo</h2>
+  <ul>
+    <li>Account, salvataggio nel cloud e classifiche: finché non elimini l'account. Le classifiche settimanali si
+      azzerano ogni lunedì, ma le righe vecchie restano salvate fino all'eliminazione dell'account.</li>
+    <li>Rapporti sui crash: 90 giorni, poi Crashlytics li cancella da solo.</li>
+    <li>Segnalazioni: il tempo necessario a controllarle.</li>
+  </ul>
+
+  <h2>Eliminare i dati</h2>
+  <p>Nel gioco: <b>Opzioni → Account → Elimina account e dati nel cloud</b>. Vengono cancellati subito il salvataggio nel cloud, le tue
+    righe nelle classifiche e l'account. Per azzerare i progressi sul telefono usa <b>Azzera progressi</b>. Puoi anche
+    chiedere l'eliminazione scrivendo a <a href="mailto:honcraft@proton.me">honcraft@proton.me</a>, anche se non hai
+    più l'app.</p>
+
+  <h2>I tuoi diritti</h2>
+  <p>Puoi chiedere in ogni momento di accedere ai tuoi dati, correggerli, cancellarli, limitarne il trattamento,
+    riceverli in un formato leggibile (portabilità) e opporti ai trattamenti basati sul legittimo interesse, scrivendo
+    al contatto qui sopra. Rispondiamo entro un mese. Se ritieni che i tuoi dati siano trattati in modo scorretto puoi
+    rivolgerti al Garante per la protezione dei dati personali (garanteprivacy.it).</p>
+
+  <h2>Minori</h2>
+  <p>Si può giocare senza account a qualsiasi età. L'account è pensato per chi ha almeno 14 anni: sotto i 14 anni serve
+    il permesso di un genitore. Se pensi che un minore di 14 anni abbia creato un account senza permesso, scrivici e lo
+    cancelliamo.</p>
+
+  <h2>Modifiche</h2>
+  <p>Se questa informativa cambia, aggiorniamo la data in alto; per cambiamenti importanti lo segnaliamo anche nel gioco.</p>
+</main>
+</body>
+</html>
